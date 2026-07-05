@@ -1,0 +1,21 @@
+[project]
+name = "gtools"
+version = "0.1.0"
+description = "Internal pentest/ops CLI toolkit"
+requires-python = ">=3.10"
+dependencies = [
+    "typer>=0.12.0",
+    "pyyaml>=6.0",
+]
+
+[project.scripts]
+gtools = "gtools_cli:cli"
+honk = "gtools_cli:cli"
+
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+py-modules = ["gtools_cli"]
+packages = ["commands", "lib"]

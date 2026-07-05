@@ -1,0 +1,34 @@
+# gtools configuration TEMPLATE.
+#
+# This file (config.yaml.example) is committed to the repo with
+# placeholder values. Your real config.yaml is gitignored and stays
+# local-only — install.sh creates it from this template automatically
+# on first run if it doesn't already exist.
+#
+# Edit config.yaml (not this file) with your real values.
+
+git:
+  name: "your-github-username"
+  email: "you@example.com"
+
+wordlists:
+  directory: "/usr/share/wordlists"
+  default: "/usr/share/wordlists/dirb/common.txt"
+
+nmap:
+  default_args: "-sV -sC -T4"
+
+wallpaper:
+  # Leave blank to auto-detect the single image in assets/, or point
+  # explicitly at a file, e.g. "/home/user/gtools/assets/background.jpg"
+  path: ""
+
+sync:
+  repos: []
+  # Example:
+  # repos:
+  #   - url: git@github.com:you/tools.git
+  #     path: /home/user/repos/tools
+  #     move:
+  #       - from: /home/user/repos/tools/payloads
+  #         to: /home/user/engagements/current/payloads
